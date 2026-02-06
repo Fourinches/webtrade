@@ -1,29 +1,23 @@
-# webtrade
+# WebTrade - 全栈电商平台
 
-This template should help get you started developing with Vue 3 in Vite.
+> 独立开发的完整电商系统，支持用户注册、商品管理、购物车、订单系统
 
-## Recommended IDE Setup
+## 技术架构
+- **前端**：Vue 3 + Vite + Vue Router 
+- **后端**：Node.js MongoDB
+- **部署**：Nginx + 云服务器
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 核心功能
+- [x] 用户认证（JWT Token）
+- [x] 商品CRUD（增删改查）
+- [x] 购物车逻辑（本地存储+数据库同步）
+- [x] 订单系统（状态机管理）
+- [x] 图片上传/管理
 
-## Customize configuration
+## 启动方式
+### 前端
+cd frontend && npm install && npm run dev
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### 后端  
+cd backend && npm install && npm start
 
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
